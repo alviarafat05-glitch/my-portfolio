@@ -635,3 +635,43 @@ img.s-edu{object-position:80% 50%}
 @media(prefers-reduced-motion:reduce){
   .hero-photo > .mist-cloud{animation:none!important;opacity:.28!important;transform:none!important}
 }
+
+
+/* Exact user-supplied hero clip — replace generated fog/leaf overlays */
+.hero-photo > .hero-fallback{
+  position:absolute!important;
+  inset:18px!important;
+  width:calc(100% - 36px)!important;
+  height:calc(100% - 36px)!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  z-index:0!important;
+}
+.hero-photo > .hero-motion{
+  position:absolute!important;
+  inset:18px!important;
+  display:block!important;
+  width:calc(100% - 36px)!important;
+  height:calc(100% - 36px)!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  border-radius:inherit!important;
+  z-index:1!important;
+  background:transparent!important;
+  opacity:0;
+  transition:opacity .8s ease;
+}
+.hero-photo > .hero-motion.is-ready{opacity:1}
+.hero-photo > .frame{z-index:7!important}
+.hero-photo::before,.hero-photo::after{content:none!important;display:none!important}
+@media(max-width:860px){
+  .hero-photo > .hero-fallback,
+  .hero-photo > .hero-motion{
+    inset:13px!important;
+    width:calc(100% - 26px)!important;
+    height:calc(100% - 26px)!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-photo > .hero-motion{display:none!important}
+}
