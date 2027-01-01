@@ -675,3 +675,25 @@ img.s-edu{object-position:80% 50%}
 @media(prefers-reduced-motion:reduce){
   .hero-photo > .hero-motion{display:none!important}
 }
+
+
+/* Mobile hero: remove the deep arched top corners that were masking the hair/head */
+@media(max-width:860px){
+  .hero-photo{
+    border-radius:28px 28px 20px 20px!important;
+    overflow:hidden!important;
+  }
+  .hero-photo > .hero-motion,
+  .hero-photo > .hero-fallback{
+    inset:10px!important;
+    width:calc(100% - 20px)!important;
+    height:calc(100% - 20px)!important;
+    object-fit:contain!important;
+    object-position:center top!important;
+    border-radius:20px!important;
+  }
+  .hero-photo > .frame{
+    inset:5px!important;
+    border-radius:24px 24px 16px 16px!important;
+  }
+}
