@@ -345,3 +345,99 @@ img.s-edu{object-position:80% 50%}
 @media(prefers-reduced-motion:reduce){
   .hero-photo .mist{display:none!important;animation:none!important}
 }
+
+/* HERO FINAL OVERRIDE — cache-busted stylesheet */
+.hero-photo{
+  position:relative!important;
+  width:100%;
+  aspect-ratio:1 / 1;
+  min-height:0!important;
+  overflow:hidden!important;
+  isolation:isolate;
+  background:#173322;
+  border:1px solid rgba(247,245,233,.48);
+  border-radius:clamp(170px,22vw,245px) clamp(170px,22vw,245px) 24px 24px;
+}
+.hero-photo > img{
+  position:absolute!important;
+  inset:16px!important;
+  width:calc(100% - 32px)!important;
+  height:calc(100% - 32px)!important;
+  max-width:none!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center center!important;
+  border-radius:inherit;
+  z-index:0!important;
+}
+.hero-photo > .frame{
+  position:absolute!important;
+  inset:7px!important;
+  z-index:6!important;
+  border:1px solid rgba(255,255,255,.88)!important;
+  border-radius:inherit!important;
+  pointer-events:none;
+}
+/* Two visible, soft white wisps rise across the lower part of the still image. */
+.hero-photo::before,
+.hero-photo::after{
+  content:""!important;
+  position:absolute!important;
+  left:-18%!important;
+  width:136%!important;
+  height:54%!important;
+  bottom:-18%!important;
+  display:block!important;
+  z-index:2!important;
+  pointer-events:none!important;
+  opacity:.34;
+  filter:blur(17px);
+  mix-blend-mode:screen;
+  background:
+    radial-gradient(ellipse 22% 32% at 12% 78%,rgba(255,255,255,.94) 0%,rgba(255,255,255,.52) 42%,transparent 78%),
+    radial-gradient(ellipse 30% 40% at 38% 65%,rgba(255,255,255,.86) 0%,rgba(255,255,255,.48) 42%,transparent 78%),
+    radial-gradient(ellipse 24% 34% at 68% 76%,rgba(255,255,255,.92) 0%,rgba(255,255,255,.5) 40%,transparent 78%),
+    radial-gradient(ellipse 20% 32% at 90% 65%,rgba(255,255,255,.82) 0%,rgba(255,255,255,.42) 42%,transparent 78%);
+  will-change:transform,opacity;
+}
+.hero-photo::after{
+  left:-24%!important;
+  bottom:-24%!important;
+  opacity:.28;
+  filter:blur(22px);
+  background:
+    radial-gradient(ellipse 26% 35% at 24% 70%,rgba(255,255,255,.9) 0%,rgba(255,255,255,.5) 42%,transparent 80%),
+    radial-gradient(ellipse 29% 38% at 58% 78%,rgba(255,255,255,.84) 0%,rgba(255,255,255,.45) 42%,transparent 80%),
+    radial-gradient(ellipse 24% 34% at 84% 68%,rgba(255,255,255,.88) 0%,rgba(255,255,255,.46) 42%,transparent 80%);
+}
+.motion .hero-photo::before{animation:alviMistUp 10s ease-in-out infinite}
+.motion .hero-photo::after{animation:alviMistUp2 14s ease-in-out 3s infinite}
+@keyframes alviMistUp{
+  0%{transform:translate3d(-2%,22%,0) scale(.82);opacity:.16}
+  20%{opacity:.62}
+  55%{transform:translate3d(5%,-30%,0) scale(1.08);opacity:.48}
+  100%{transform:translate3d(12%,-105%,0) scale(1.34);opacity:0}
+}
+@keyframes alviMistUp2{
+  0%{transform:translate3d(5%,25%,0) scale(.78);opacity:.12}
+  22%{opacity:.52}
+  60%{transform:translate3d(-4%,-34%,0) scale(1.12);opacity:.42}
+  100%{transform:translate3d(-12%,-110%,0) scale(1.42);opacity:0}
+}
+@media(max-width:860px){
+  .hero-photo{
+    width:100%;
+    aspect-ratio:1 / 1;
+    max-height:min(82svh,680px);
+    border-radius:clamp(150px,43vw,220px) clamp(150px,43vw,220px) 22px 22px;
+  }
+  .hero-photo > img{
+    inset:12px!important;
+    width:calc(100% - 24px)!important;
+    height:calc(100% - 24px)!important;
+  }
+  .hero-photo > .frame{inset:6px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-photo::before,.hero-photo::after{animation:none!important;opacity:.32!important;transform:none!important}
+}
