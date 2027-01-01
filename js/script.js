@@ -112,25 +112,7 @@
     }
   });
 
-  // Hero video: the intro eases to a stop, then the blinking clip takes over
-  const intro = $('.hero-photo video:not(.idle)'), idle = $('.hero-photo .idle'), replay = $('.replay');
-  intro.muted = idle.muted = true;
-  const play = () => {
-    // fade back to the photo first, so a replay never jumps between poses
-    const wait = intro.classList.contains('playing') ? 650 : 0;
-    replay.hidden = true;
-    intro.classList.remove('playing'); idle.classList.remove('playing');
-    setTimeout(() => {
-      idle.pause(); idle.currentTime = 0; intro.currentTime = 0;
-      intro.play().catch(() => { replay.hidden = false; });
-    }, wait);
-  };
-  intro.addEventListener('playing', () => intro.classList.add('playing'));
-  intro.addEventListener('ended', () => { idle.play().catch(() => {}); replay.hidden = false; });
-  idle.addEventListener('playing', () => idle.classList.add('playing'));
-  replay.addEventListener('click', play);
-  if (motion) { idle.preload = 'auto'; idle.load(); setTimeout(play, 900); }
-  else replay.hidden = false;
+  // Hero uses a still portrait with lightweight CSS background motion only.
 
   $('#year').textContent = new Date().getFullYear();
   move(); update();
