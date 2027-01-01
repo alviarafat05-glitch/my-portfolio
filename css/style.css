@@ -541,3 +541,97 @@ img.s-edu{object-position:80% 50%}
 @media(prefers-reduced-motion:reduce){
   .hero-photo > .mist-cloud{animation:none!important;opacity:.34!important}
 }
+
+
+/* Cinematic, layered fog inspired by the user's reference clip */
+.hero-photo > .fog-filter-defs{
+  position:absolute!important;
+  width:0!important;
+  height:0!important;
+  overflow:hidden!important;
+  pointer-events:none!important;
+}
+.hero-photo > .mist-cloud{
+  position:absolute!important;
+  z-index:4!important;
+  display:block!important;
+  pointer-events:none!important;
+  top:auto!important;
+  left:-22%!important;
+  bottom:-27%!important;
+  width:145%!important;
+  height:78%!important;
+  border-radius:48%!important;
+  opacity:0!important;
+  transform:translate3d(-3%,18%,0) scale(.82);
+  filter:url(#portfolio-fog-warp) blur(11px)!important;
+  mix-blend-mode:screen!important;
+  background:
+    radial-gradient(ellipse 22% 34% at 12% 78%,rgba(255,255,255,.96) 0%,rgba(255,255,255,.56) 34%,rgba(255,255,255,.16) 59%,transparent 78%),
+    radial-gradient(ellipse 29% 42% at 34% 72%,rgba(255,255,255,.92) 0%,rgba(255,255,255,.54) 32%,rgba(255,255,255,.12) 62%,transparent 82%),
+    radial-gradient(ellipse 25% 39% at 61% 81%,rgba(255,255,255,.92) 0%,rgba(255,255,255,.52) 35%,rgba(255,255,255,.13) 62%,transparent 82%),
+    radial-gradient(ellipse 22% 34% at 88% 73%,rgba(255,255,255,.94) 0%,rgba(255,255,255,.53) 34%,rgba(255,255,255,.12) 63%,transparent 82%),
+    linear-gradient(to top,rgba(255,255,255,.15),transparent 76%)!important;
+  -webkit-mask-image:linear-gradient(to top,#000 0%,rgba(0,0,0,.94) 38%,rgba(0,0,0,.56) 68%,transparent 100%);
+  mask-image:linear-gradient(to top,#000 0%,rgba(0,0,0,.94) 38%,rgba(0,0,0,.56) 68%,transparent 100%);
+  will-change:transform,opacity;
+}
+.hero-photo > .mist-cloud-a{
+  left:-25%!important;
+  bottom:-30%!important;
+  height:80%!important;
+  animation:fogBillowA 14s ease-in-out infinite!important;
+}
+.hero-photo > .mist-cloud-b{
+  left:-7%!important;
+  bottom:-33%!important;
+  width:138%!important;
+  height:72%!important;
+  filter:url(#portfolio-fog-warp) blur(15px)!important;
+  background:
+    radial-gradient(ellipse 20% 31% at 18% 80%,rgba(255,255,255,.9) 0%,rgba(255,255,255,.48) 40%,transparent 80%),
+    radial-gradient(ellipse 28% 43% at 48% 69%,rgba(255,255,255,.88) 0%,rgba(255,255,255,.48) 39%,transparent 82%),
+    radial-gradient(ellipse 23% 36% at 78% 80%,rgba(255,255,255,.92) 0%,rgba(255,255,255,.48) 38%,transparent 80%)!important;
+  animation:fogBillowB 17s ease-in-out 4.8s infinite!important;
+}
+.hero-photo > .mist-cloud-c{
+  left:-34%!important;
+  bottom:-25%!important;
+  width:154%!important;
+  height:58%!important;
+  filter:url(#portfolio-fog-warp) blur(19px)!important;
+  opacity:0!important;
+  background:
+    radial-gradient(ellipse 17% 27% at 18% 76%,rgba(255,255,255,.88) 0%,rgba(255,255,255,.42) 42%,transparent 80%),
+    radial-gradient(ellipse 23% 34% at 46% 65%,rgba(255,255,255,.86) 0%,rgba(255,255,255,.4) 42%,transparent 82%),
+    radial-gradient(ellipse 18% 28% at 78% 78%,rgba(255,255,255,.9) 0%,rgba(255,255,255,.4) 40%,transparent 80%)!important;
+  animation:fogWispsC 19s ease-in-out 8.5s infinite!important;
+}
+@keyframes fogBillowA{
+  0%{opacity:0;transform:translate3d(-5%,20%,0) scale(.82)}
+  13%{opacity:.66}
+  36%{opacity:.58;transform:translate3d(0,-13%,0) scale(1)}
+  63%{opacity:.42;transform:translate3d(6%,-48%,0) scale(1.18)}
+  84%{opacity:.18;transform:translate3d(10%,-76%,0) scale(1.34)}
+  100%{opacity:0;transform:translate3d(13%,-96%,0) scale(1.48)}
+}
+@keyframes fogBillowB{
+  0%{opacity:0;transform:translate3d(7%,18%,0) scale(.78)}
+  16%{opacity:.58}
+  42%{opacity:.52;transform:translate3d(-2%,-18%,0) scale(1.05)}
+  70%{opacity:.33;transform:translate3d(-8%,-58%,0) scale(1.25)}
+  100%{opacity:0;transform:translate3d(-14%,-105%,0) scale(1.5)}
+}
+@keyframes fogWispsC{
+  0%{opacity:0;transform:translate3d(-4%,16%,0) scale(.8)}
+  18%{opacity:.44}
+  48%{opacity:.36;transform:translate3d(5%,-25%,0) scale(1.1)}
+  76%{opacity:.2;transform:translate3d(10%,-66%,0) scale(1.32)}
+  100%{opacity:0;transform:translate3d(16%,-110%,0) scale(1.55)}
+}
+@media(max-width:860px){
+  .hero-photo > .mist-cloud{height:68%!important;bottom:-25%!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-photo > .mist-cloud{animation:none!important;opacity:.28!important;transform:none!important}
+}
