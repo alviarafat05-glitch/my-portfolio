@@ -697,3 +697,14 @@ img.s-edu{object-position:80% 50%}
     border-radius:24px 24px 16px 16px!important;
   }
 }
+
+
+/* Mobile: reserve space below the fixed top navigation before the hero portrait */
+@media(max-width:860px){
+  .hero{
+    padding-top:88px!important;
+  }
+  .hero-photo{
+    margin-top:0!important;
+  }
+}
