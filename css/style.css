@@ -806,7 +806,7 @@ img.s-edu{object-position:80% 50%}
 .education-emblem{
   display:block;
   flex:0 0 auto;
-  background-image:url("../assets/images/portfolio-logos-sprite.webp");
+  background-image:url("../assets/images/portfolio-logos-sprite.webp?v=20270101-2000");
   background-repeat:no-repeat;
   background-size:400% 300%;
 }
