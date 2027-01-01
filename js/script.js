@@ -101,6 +101,14 @@
   addEventListener('resize', () => { pos = null; move(); update(); });
   (document.fonts ? document.fonts.ready : Promise.resolve()).then(move);
 
+  // Play the exact supplied hero clip when the file is present; keep the still portrait as fallback.
+  const heroMotion = $('.hero-motion');
+  if (heroMotion && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    heroMotion.addEventListener('playing', () => heroMotion.classList.add('is-ready'));
+    heroMotion.addEventListener('error', () => heroMotion.classList.remove('is-ready'));
+    heroMotion.play().catch(() => {});
+  }
+
   // Copy email
   $('#copy').addEventListener('click', async e => {
     const status = $('.status'), mail = e.currentTarget.dataset.mail;
