@@ -873,3 +873,58 @@ img.s-edu{object-position:80% 50%}
   .experience-card h3{font-size:1.18rem}
   .education-emblem{width:min(62%,220px)}
 }
+
+
+/* Make the uploaded logos use more of each square frame */
+.experience-top{
+  min-height:112px;
+  align-items:center;
+  gap:12px;
+  margin-bottom:20px;
+}
+.experience-logo{
+  width:112px;
+  height:112px;
+  flex:0 0 112px;
+  border-radius:16px;
+  padding:0;
+  background-size:448% 336%;
+  background-color:#fff;
+  filter:contrast(1.12) saturate(1.04);
+}
+.experience-duration{
+  max-width:calc(100% - 124px);
+  font-size:.62rem;
+  line-height:1.45;
+}
+.logo-school{background-position:-1.72% -2.54%}
+.logo-college{background-position:30.46% -2.54%}
+.logo-apc{background-position:62.64% -2.54%}
+.logo-apssc{background-position:94.83% -2.54%}
+.logo-sakib{background-position:-1.72% 44.92%}
+.logo-avenzo{background-position:30.46% 44.92%}
+.logo-daraz{background-position:62.64% 44.92%}
+.logo-10ms{background-position:94.83% 44.92%}
+.logo-rokomari{background-position:-1.72% 92.37%}
+.logo-fabrilife{background-position:30.46% 92.37%}
+.logo-bdoc{background-position:62.64% 92.37%}
+.timeline figure{
+  aspect-ratio:1/1;
+  display:grid;
+  place-items:center;
+  padding:0;
+  overflow:hidden;
+}
+.education-emblem{
+  width:100%;
+  height:100%;
+  aspect-ratio:1;
+  background-size:448% 336%;
+  filter:contrast(1.12) saturate(1.04);
+}
+@media(max-width:760px){
+  .experience-top{min-height:100px;margin-bottom:17px}
+  .experience-logo{width:100px;height:100px;flex-basis:100px}
+  .experience-duration{max-width:calc(100% - 112px)}
+  .education-emblem{width:100%;height:100%}
+}
