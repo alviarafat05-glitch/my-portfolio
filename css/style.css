@@ -219,3 +219,55 @@ img.s-edu{object-position:80% 50%}
 @media(prefers-reduced-motion:reduce){
   .hero-photo .leaves i,.hero-photo .mist{animation:none!important;display:none!important}
 }
+
+
+/* Hero polish: keep the portrait inside its frame and make the rising mist visible */
+.hero-photo{
+  border:1px solid rgba(247,245,233,.46);
+  border-radius:clamp(170px,22vw,245px) clamp(170px,22vw,245px) 24px 24px;
+  overflow:hidden;
+}
+.hero-photo img{
+  inset:0!important;
+  width:100%;
+  height:100%!important;
+  object-fit:cover;
+  object-position:48% 20%;
+  border-radius:inherit;
+}
+.hero-photo .frame{
+  inset:12px!important;
+  border-radius:inherit;
+  border:1px solid rgba(247,245,233,.72);
+  z-index:5;
+}
+.hero-photo .mist{
+  z-index:2;
+  display:block;
+  filter:blur(16px);
+  mix-blend-mode:screen;
+  opacity:0;
+  border-radius:48%;
+  background:
+    radial-gradient(ellipse at 22% 70%,rgba(255,255,255,.82) 0%,rgba(255,255,255,.56) 19%,transparent 48%),
+    radial-gradient(ellipse at 52% 58%,rgba(255,255,255,.72) 0%,rgba(255,255,255,.44) 23%,transparent 54%),
+    radial-gradient(ellipse at 82% 72%,rgba(255,255,255,.78) 0%,rgba(255,255,255,.48) 20%,transparent 49%);
+}
+.hero-photo .mist-one{width:120%;height:55%;left:-12%;bottom:-16%}
+.hero-photo .mist-two{width:112%;height:50%;right:-18%;bottom:-17%}
+.hero-photo .mist-three{width:126%;height:46%;left:-8%;bottom:-20%}
+.motion .hero-photo .mist{animation:mistRise 12s ease-in-out infinite}
+.motion .hero-photo .mist-two{animation-delay:4s!important;animation-duration:15s}
+.motion .hero-photo .mist-three{animation-delay:8s!important;animation-duration:17s}
+@keyframes mistRise{
+  0%{opacity:0;transform:translate3d(-5%,24%,0) scale(.74)}
+  14%{opacity:.68}
+  34%{opacity:.56;transform:translate3d(0,-16%,0) scale(1)}
+  62%{opacity:.38;transform:translate3d(7%,-62%,0) scale(1.22)}
+  84%{opacity:.16}
+  100%{opacity:0;transform:translate3d(13%,-118%,0) scale(1.48)}
+}
+@media(max-width:860px){
+  .hero-photo{border-radius:clamp(150px,43vw,220px) clamp(150px,43vw,220px) 22px 22px}
+  .hero-photo .frame{inset:9px!important}
+}
