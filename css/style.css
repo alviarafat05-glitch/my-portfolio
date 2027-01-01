@@ -762,3 +762,23 @@ img.s-edu{object-position:80% 50%}
   .experience-card{min-height:0;padding:25px;border-radius:24px}
   .experience-top{margin-bottom:22px}
 }
+
+
+/* Company social links inside work experience cards */
+.experience-link{
+  position:relative;z-index:1;
+  display:inline-flex;align-items:center;gap:9px;
+  margin-top:24px;padding:9px 13px;
+  border:1px solid rgba(96,124,85,.28);
+  border-radius:999px;
+  color:var(--forest);
+  font-size:.78rem;font-weight:700;
+  text-decoration:none;
+  transition:background .25s ease,color .25s ease,border-color .25s ease,transform .25s ease;
+}
+.experience-link span{font-size:1rem;line-height:1}
+.experience-link:hover{
+  background:var(--forest);color:var(--cream);
+  border-color:var(--forest);transform:translateY(-2px);
+}
+.experience-link:focus-visible{outline:2px solid var(--moss);outline-offset:4px}
