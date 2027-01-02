@@ -902,3 +902,5 @@ body{background:#0C0D0F url("../assets/images/watermark.svg") repeat}
 .skills,.edu{background:rgb(255 255 255/.022)}
 .contact{background:radial-gradient(70% 280px at 50% 0,rgb(224 36 111/.2),transparent)}
 .hero-copy{background:radial-gradient(90% 60% at 0% 0%,rgb(255 138 61/.17),transparent 70%),radial-gradient(80% 60% at 100% 100%,rgb(224 36 111/.13),transparent 70%)}
+
+.brand .brand-mono{width:36px;height:36px;border-radius:8px;flex:none}
