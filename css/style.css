@@ -800,36 +800,19 @@ img.s-edu{object-position:80% 50%}
 .experience-top{
   align-items:center;
   margin-bottom:24px;
-  min-height:82px;
-}
-.experience-logo,
-.education-emblem{
-  display:block;
-  flex:0 0 auto;
-  background-image:url("../assets/images/portfolio-logos-sprite.webp?v=20270101-2215");
-  background-repeat:no-repeat;
-  background-size:400% 300%;
+  min-height:96px;
 }
 .experience-logo{
-  width:82px;height:82px;
-  border-radius:18px;
-  border:1px solid rgba(20,45,32,.10);
-  background-color:#fff;
-  box-shadow:0 7px 19px rgba(20,45,32,.07);
+  display:block;
+  flex:0 0 auto;
+  width:96px;height:96px;
+  object-fit:contain;
+  border-radius:20px;
+  background:#fff;
+  box-shadow:0 0 0 1px rgba(20,45,32,.10),0 7px 19px rgba(20,45,32,.08);
 }
-.logo-school{background-position:0% 0%}
-.logo-college{background-position:33.333333% 0%}
-.logo-apc{background-position:66.666667% 0%}
-.logo-apssc{background-position:100% 0%}
-.logo-sakib{background-position:0% 50%}
-.logo-avenzo{background-position:33.333333% 50%}
-.logo-daraz{background-position:66.666667% 50%}
-.logo-10ms{background-position:100% 50%}
-.logo-rokomari{background-position:0% 100%}
-.logo-fabrilife{background-position:33.333333% 100%}
-.logo-bdoc{background-position:66.666667% 100%}
 .experience-duration{
-  max-width:calc(100% - 94px);
+  max-width:calc(100% - 112px);
   white-space:normal;
   text-align:right;
   line-height:1.45;
@@ -851,25 +834,27 @@ img.s-edu{object-position:80% 50%}
   display:grid;
   place-items:center;
   aspect-ratio:4/3;
-  background:var(--cream);
+  background:#fff;
   border:1px solid rgba(20,45,32,.10);
   border-radius:26px;
   overflow:hidden;
 }
-.education-emblem{
-  width:min(58%,230px);
+.timeline figure .education-emblem{
+  width:66%;height:auto;
   aspect-ratio:1;
-  border-radius:0;
-  background-color:transparent;
+  margin:0;
+  object-fit:contain;
+  filter:none;
+  animation:none;
 }
+.timeline li:hover .education-emblem{scale:1.03}
 @media(max-width:1050px){
   .experience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:760px){
   .experience-grid{grid-template-columns:1fr;gap:14px}
   .experience-card{min-height:0;padding:23px;border-radius:22px}
-  .experience-top{margin-bottom:17px;min-height:74px}
-  .experience-logo{width:74px;height:74px;border-radius:16px}
+  .experience-top{margin-bottom:17px;min-height:88px}
+  .experience-logo{width:88px;height:88px;border-radius:18px}
   .experience-card h3{font-size:1.18rem}
-  .education-emblem{width:min(62%,220px)}
 }
