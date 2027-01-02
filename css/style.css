@@ -858,3 +858,11 @@ img.s-edu{object-position:80% 50%}
   .experience-logo{width:88px;height:88px;border-radius:18px}
   .experience-card h3{font-size:1.18rem}
 }
+
+/* Original brand colours for social icons */
+:is(.social,.mini)[href*="facebook.com"]{--brand:#1877f2}
+:is(.social,.mini)[href*="instagram.com"]{--brand:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
+:is(.social,.mini)[href*="linkedin.com"]{--brand:#0a66c2}
+:is(.social,.mini)[href*="threads."]{--brand:#000}
+.social .ico,.mini{background:var(--brand,var(--cream));color:#fff;box-shadow:0 0 0 1px rgb(255 255 255/.22)}
+.mini:hover{background:var(--brand,var(--lime))}
