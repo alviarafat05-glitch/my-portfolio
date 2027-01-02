@@ -930,3 +930,14 @@ body{background:#0C0D0F url("../assets/images/watermark.svg") repeat}
 .ttt-board svg.win{position:absolute;inset:0;pointer-events:none;stroke:#F5F2EE;stroke-width:1.2;opacity:.85}
 @keyframes ttt-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 .play .btn{justify-self:center}
+
+/* Games section tabs (js/games.js) */
+.game-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
+.game-tabs button{padding:8px 18px;border-radius:99px;cursor:pointer;font:inherit;font-size:.9rem;color:#F5F2EE;background:rgb(255 255 255/.04);border:1px solid rgb(255 255 255/.14)}
+.game-tabs button[aria-pressed="true"]{border-color:#FF8A3D;background:rgb(255 138 61/.16)}
+.game-tabs button:focus-visible{outline:2px solid #FFD166;outline-offset:2px}
+.game[hidden]{display:none}
+/* keep the whole game on screen after jumping from the menu */
+.play{padding-block:16px 72px}
+.ttt-board{width:min(100%,max(260px,100svh - 450px));justify-self:center}
+@media (max-height:800px) and (min-width:700px){.play h2{font-size:2.6rem}}

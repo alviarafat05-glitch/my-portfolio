@@ -15,7 +15,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/images/favicon-aa.svg">
 <link rel="apple-touch-icon" href="assets/images/apple-touch-aa.png">
 <script>if((performance.getEntriesByType('navigation')[0]||{}).type==='reload'){history.scrollRestoration='manual';if(location.hash)history.replaceState(null,'',location.pathname+location.search);addEventListener('load',function(){scrollTo({top:0,behavior:'instant'})})}else{history.scrollRestoration='auto'}</script>
-<link rel="stylesheet" href="css/style.css?v=20270102-1810">
+<link rel="stylesheet" href="css/style.css?v=20270102-1815">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Arafat Alvi","email":"mailto:alviarafat05@gmail.com","sameAs":["https://www.facebook.com/arafath.alvi.2025/","https://www.instagram.com/alvi_arafat_05/","https://www.linkedin.com/in/arafat-alvi-student-941341404/","https://www.threads.com/@alvi_arafat_05","https://x.com/alvi_arafat_05"]}</script>
 </head>
@@ -23,7 +23,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav">
   <a class="brand" href="#home"><img class="brand-mono" src="assets/images/favicon-aa.svg" width="36" height="36" alt="">Arafat Alvi</a>
-  <nav id="menu" aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+  <nav id="menu" aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#education">Education</a><a href="#games">Games</a><a href="#contact">Contact</a></nav>
   <button class="burger" aria-controls="menu" aria-expanded="false" aria-label="Open menu"><i></i><i></i></button>
 </header>
 <main id="main">
@@ -152,9 +152,10 @@
   </div>
 </section>
 
-<section class="play" id="play" aria-labelledby="h-play">
+<section class="play" id="games" aria-labelledby="h-play">
   <h2 id="h-play" class="words">Play with me</h2>
-  <div class="play-box">
+  <div class="game-tabs" id="game-tabs" role="group" aria-label="Choose a game"></div>
+  <div class="play-box game" data-name="Tic Tac Toe">
     <div class="ttt-score"><div>You (X)<b id="ttt-x">0</b></div><div>Draw<b id="ttt-d">0</b></div><div>Alvi (O)<b id="ttt-o">0</b></div></div>
     <p class="ttt-msg" id="ttt-msg" aria-live="polite">Your turn</p>
     <div class="ttt-board" id="ttt-board"></div>
@@ -182,6 +183,7 @@
 </footer>
 <script src="js/script.js" defer></script>
 <script src="js/game.js?v=20270102-1810" defer></script>
+<script src="js/games.js?v=20270102-1815" defer></script>
 <script src="js/effects.js?v=20270102-1757" defer></script>
 </body>
 </html>
