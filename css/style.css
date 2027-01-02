@@ -895,3 +895,10 @@ h1 .line>span{background:linear-gradient(120deg,#FF8A3D,#FFD166);-webkit-backgro
 .social .ico,.mini{background:var(--brand,#F5F2EE)}
 .hero .hero-photo{background:#0C0D0F!important;border-color:rgb(255 178 115/.35)!important}
 .hero .hero-photo>.frame{border-color:rgb(255 178 115/.8)!important;outline:0!important}
+
+/* One continuous watermark across the full page width */
+body{background:#0C0D0F url("../assets/images/watermark.svg") repeat}
+.about,.work,.skills,.edu,footer,.hero{background:transparent}
+.skills,.edu{background:rgb(255 255 255/.022)}
+.contact{background:radial-gradient(70% 280px at 50% 0,rgb(224 36 111/.2),transparent)}
+.hero-copy{background:radial-gradient(90% 60% at 0% 0%,rgb(255 138 61/.17),transparent 70%),radial-gradient(80% 60% at 100% 100%,rgb(224 36 111/.13),transparent 70%)}
