@@ -904,3 +904,8 @@ body{background:#0C0D0F url("../assets/images/watermark.svg") repeat}
 .hero-copy{background:radial-gradient(90% 60% at 0% 0%,rgb(255 138 61/.17),transparent 70%),radial-gradient(80% 60% at 100% 100%,rgb(224 36 111/.13),transparent 70%)}
 
 .brand .brand-mono{width:36px;height:36px;border-radius:8px;flex:none}
+
+/* Five social cards, including X */
+:is(.social,.mini)[href*="//x.com"]{--brand:#000}
+@media(min-width:1101px){.socials{grid-template-columns:repeat(5,minmax(0,1fr))}.social{flex-direction:column;text-align:center;gap:10px;height:100%}}
+@media(min-width:561px) and (max-width:1100px){.socials li:last-child:nth-child(odd){grid-column:1/-1}}
