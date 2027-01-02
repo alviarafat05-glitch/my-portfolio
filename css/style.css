@@ -912,3 +912,21 @@ body{background:#0C0D0F url("../assets/images/watermark.svg") repeat}
 
 /* Threads that follow the cursor (js/effects.js) */
 .fx-threads{position:fixed;inset:0;width:100%;height:100%;z-index:39;pointer-events:none;mix-blend-mode:screen}
+
+/* Play with me: tic tac toe (js/game.js) */
+.play{padding:96px max(16px,env(safe-area-inset-left,0px));text-align:center}
+.play-box{max-width:400px;margin:28px auto 0;display:grid;gap:18px}
+.ttt-score{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ttt-score div{background:rgb(255 255 255/.04);border:1px solid rgb(255 255 255/.12);border-radius:14px;padding:10px;color:#A5A29E;font-size:.8rem}
+.ttt-score b{display:block;font-size:1.5rem;color:#F5F2EE;font-variant-numeric:tabular-nums}
+.ttt-msg{margin:0;min-height:1.5em;font-size:1.1rem}
+.ttt-board{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ttt-board button{aspect-ratio:1;border-radius:22px;padding:18%;line-height:0;cursor:pointer;background:rgb(255 255 255/.04);border:1px solid rgb(255 255 255/.12)}
+.ttt-board button:hover{border-color:rgb(255 138 61/.55)}
+.ttt-board button:focus-visible{outline:2px solid #FFD166;outline-offset:2px}
+.ttt-board svg{width:100%;height:100%;fill:none;stroke-width:11;stroke-linecap:round}
+.ttt-board .x{stroke:#FF7A45}.ttt-board .o{stroke:#FFD166}
+.ttt-board path,.ttt-board circle{stroke-dasharray:1;animation:ttt-draw .35s ease-out both}
+.ttt-board svg.win{position:absolute;inset:0;pointer-events:none;stroke:#F5F2EE;stroke-width:1.2;opacity:.85}
+@keyframes ttt-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.play .btn{justify-self:center}
