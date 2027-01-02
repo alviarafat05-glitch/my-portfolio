@@ -866,6 +866,3 @@ img.s-edu{object-position:80% 50%}
 :is(.social,.mini)[href*="threads."]{--brand:#000}
 .social .ico,.mini{background:var(--brand,var(--cream));color:#fff;box-shadow:0 0 0 1px rgb(255 255 255/.22)}
 .mini:hover{background:var(--brand,var(--lime))}
-
-/* Avatar beside the name in the header */
-.brand .brand-avatar{width:44px;height:44px;border-radius:0;object-fit:cover;flex:none}
